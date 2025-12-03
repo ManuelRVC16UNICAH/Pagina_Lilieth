@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Banco de Desarrollo — Sitio Oficial</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <div class="brand" aria-label="Banco de Desarrollo">
+        <img src="./Img/Logo-removebg-preview.png"
+             alt="Logo Banco de Desarrollo"
+             class="logo" />
+        <div class="brand-text">
+          <h1 class="bank-name">BANCO DE DESARROLLO</h1>
+          <p class="tagline">Impulsando el progreso de todos</p>
+        </div>
+      </div>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+        ☰
+      </button>
+
+      <nav id="main-nav" class="main-nav" role="navigation" aria-label="Menú principal">
+        <ul>
+          <li><a href="#home">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#bancalinea">Banca en línea</a></li>
+          <li><a href="#programas">Programas</a></li>
+          <li><a href="#simuladores">Simuladores</a></li>
+          <li><a href="#sucursales">Sucursales</a></li>
+          <li><a href="#atencion">Atención</a></li>
+          <li><a class="cta" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO / BANNER PLACEHOLDER (opción B: drop-zone elegante) -->
+  <main>
+    <section id="home" class="hero" aria-label="Banner principal">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h2>Financiamos el desarrollo con impacto social</h2>
+          <p>Facilitamos acceso al crédito, promovemos la inclusión financiera y acompañamos proyectos que generan empleo y bienestar.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#programas">Fondo de Impulso al Desarrollo</a>
+            <a class="btn outline" href="#productos">Ver productos</a>
+          </div>
+        </div>
+
+        <div class="hero-dropzone" role="img" aria-label="Placeholder para banner institucional">
+          <div class="drop-inner">
+            <p class="drop-title"><img src="./Img/Imageninstitucional.jpeg" alt=""></p>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="quick-access" aria-hidden="true">
+        <a href="#bancalinea" class="quick">Banca en línea</a>
+        <a href="#simuladores" class="quick">Simuladores</a>
+        <a href="#programas" class="quick">Programas</a>
+        <a href="#sucursales" class="quick">Sucursales</a>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section class="highlights section">
+      <div class="container grid-3">
+        <article class="card">
+          <h3>Noticias destacadas</h3>
+          <ul class="news-list">
+            <li><strong>Nuevo fondo PYME:</strong> Financiamiento a tasas preferenciales.</li>
+            <li><strong>Programa agrícola:</strong> Recursos para productores locales.</li>
+            <li><strong>Educación financiera:</strong> Cursos y talleres gratuitos.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Calculadora rápida</h3>
+          <p>Simula plazos e intereses de forma rápida con nuestros simuladores.</p>
+          <a class="btn small" href="#simuladores">Ir al simulador</a>
+        </article>
+
+        <article class="card">
+          <h3>Promociones</h3>
+          <p>Ofertas vigentes en créditos vehiculares y tarjetas para emprendedores.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="nosotros" class="section alt">
+      <div class="container">
+        <h2>Nosotros</h2>
+        <br>
+        <b><p class="noso">Somos un banco comprometido con el desarrollo económico sostenible y la inclusión financiera en Honduras.</p></b>
+        <br>
+        <img src="./Img/nosotros2.jpeg" alt="">
+        <br>
+        <br>
+        <h3>Visión</h3>
+        <br>
+        <p>Aspiramos a ser la institución líder en financiamiento del desarrollo, reconocida por su impacto positivo en las comunidades y su capacidad para transformar realidades a través de la inversión estratégica en proyectos innovadores.</p>
+         <br>
+         <br>
+        <h3>Misión</h3>
+        <br>
+        <p>Facilitar el acceso al crédito y recursos para proyectos que fomenten el desarrollo sostenible y la creación de empleo, contribuyendo así al bienestar de la sociedad en su conjunto.</p>
+         <br>
+         <br>
+        <h3>Historia</h3>
+        <br>
+        <p>El Banco de Desarrollo nació por la necesidad de atender retos nacionales: baja productividad en el campo, infraestructura limitada y escaso acceso al crédito para microempresas. Fundado para canalizar recursos hacia proyectos estratégicos que generen riqueza sostenible y oportunidades laborales, se consolidó como un motor de transformación nacional.</p>
+        <br>
+        <br>
+        <h3>Evolución</h3>
+        <br>
+        <p>En sus primeros años, el Banco de Desarrollo se enfocó en créditos blandos y asistencia técnica.
+          Posteriormente, amplió su alcance con fondos de garantía, alianzas con organismos internacionales y programas de inversión público-privada.
+         Se convirtió en un referente regional, mostrando que el crédito orientado al desarrollo puede transformar comunidades enteras.
+        </p>
+        <br>
+        <br>
+        <h3>Legado</h3>
+        <br>
+        <p>El Banco de Desarrollo no solo es una institución financiera, sino un motor de transformación nacional. Su historia refleja cómo una visión estratégica puede convertir el crédito en un instrumento de equidad, crecimiento y esperanza para las generaciones futuras.</p>
+      </div>
+    </section>
+    <!-- PRODUCTOS Y SERVICIOS -->
+    <section id="productos" class="section">
+      <div class="container">
+        <h2>Productos y servicios</h2>
+
+        <div class="products-grid-4">
+
+          <!-- AHORRO -->
+          <div class="product-card card">
+            <h4>Ahorro</h4>
+            <ul>
+              <li>Cuenta de ahorro tradicional</li>
+              <li>Cuenta de ahorro infantil</li>
+              <li>Cuenta de ahorro empresarial</li>
+            </ul>
+          </div>
+
+          <!-- PRÉSTAMOS -->
+          <div class="product-card card">
+            <h4>Préstamos</h4>
+            <ul>
+              <li>Préstamos personales</li>
+              <li>Préstamos para vivienda</li>
+              <li>Préstamos para vehículo</li>
+              <li>Préstamos para emprendedores</li>
+              <li>Préstamos agropecuarios</li>
+              <li>Créditos de infraestructura</li>
+              <li>Microcréditos</li>
+              <li>Préstamos para turismo</li>
+              <li>Créditos para innovación</li>
+              <li>Préstamos para PYMES</li>
+            </ul>
+          </div>
+
+          <!-- PASOS PARA ABRIR CUENTA (COLUMNA 3) -->
+          <div class="product-card card">
+            <h4>Pasos para abrir una cuenta</h4>
+            <ol>
+              <li>Presentación de requisitos</li>
+              <li>Selección del tipo de cuenta</li>
+              <li>Llenado del formulario</li>
+              <li>Verificación de identidad</li>
+              <li>Depósito inicial</li>
+              <li>Activación de tarjeta</li>
+              <li>Acceso a banca digital</li>
+            </ol>
+          </div>
+
+          <!-- TARJETAS -->
+          <div class="product-card card">
+            <h4>Tarjetas</h4>
+
+            <div class="cards-row">
+
+              <figure class="card-img">
+                <img src="./Img/Tarjeta2.jpeg" alt="Tarjeta Básica">
+                <figcaption>Tarjeta Desarrollo Básica</figcaption>
+              </figure>
+
+              <figure class="card-img">
+                <img src="./Img/Tarjeta 1.jpeg" alt="Tarjeta Plus">
+                <figcaption>Tarjeta Desarrollo Plus</figcaption>
+              </figure>
+
+              <figure class="card-img">
+                <img src="./Img/Tarejta 3.jpeg" alt="Tarjeta Verde">
+                <figcaption>Tarjeta Desarrollo Verde</figcaption>
+              </figure>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- BANCA EN LÍNEA -->
+    <section id="bancalinea" class="section alt">
+      <div class="container grid-2">
+        <div>
+          <h2>Banca en línea</h2>
+          <p>Transferencias, pagos, consulta de saldos, control de tarjetas y más.</p>
+          <ul>
+            <li>Registro y creación de usuario</li>
+            <li>Recuperación de contraseña</li>
+            <li>Transferencias y pagos</li>
+            <li>Consulta de saldos</li>
+            <li>Control de tarjetas</li>
+            <li>Doble autenticación</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Contacto digital</h3>
+          <p>Chat, WhatsApp y correo electrónico para soporte en línea.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMAS -->
+    <section id="programas" class="section">
+      <div class="container">
+        <h2>Programas de Desarrollo</h2>
+
+        <div class="program-grid">
+          <div class="program-card card">
+            <img src="./Img/programa.jpeg">
+            <h4>Fondo de Impulso</h4>
+            <p>Créditos productivos, asistencia técnica y apoyo rural.</p>
+          </div>
+
+          <div class="program-card card">
+            <img src="./Img/programa 1.jpeg">
+            <h4>Desarrollo Rural</h4>
+            <p>Financiamiento para productores y cooperativas.</p>
+          </div>
+
+          <div class="program-card card">
+            <img src="./Img/programa2.jpeg">
+            <h4>Emprendimiento</h4>
+            <p>Capital semilla, formación empresarial y asesorías.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- SIMULADORES -->  
+
+<section id="simuladores" class="section alt">  
+  <div class="container">  
+    <h2 style="text-align:center; color:#0A6A46; margin-bottom:2rem;">Simuladores</h2>  
+
+  
+
+<!-- Calculadora de valor futuro -->  
+<div class="calc-card card" style="max-width:400px; margin:2rem auto; padding:1.5rem;">  
+  <h3 style="text-align:center; color:#0A6A46; margin-bottom:1rem;">Calculadora de préstamos</h3>  
+
+  <label for="prestamo">Monto del préstamo (L.):</label>  
+  <input id="prestamo" type="number" class="input" placeholder="Ej. 7000"/>  
+
+  <label for="interes">Tasa de interés anual (%):</label>  
+  <input id="interes" type="number" step="0.01" class="input" placeholder="Ej. 12.5"/>  
+
+  <label for="periodos">Número de periodos </label>  
+  <input id="periodos" type="number" class="input" placeholder="Ej. 36"/>  
+
+  <div style="display:flex; gap:0.5rem; margin-top:1rem;">  
+    <button id="calcular" class="btn" style="flex:1;">Calcular</button>  
+    <button id="limpiar" class="btn" style="flex:1; background:#f5f5f5; color:#0A6A46; box-shadow:none;">Limpiar</button>  
+  </div>  
+
+  <p id="resultado" style="margin-top:1rem; font-weight:bold; text-align:center; color:#0A6A46;"></p>  
+</div>  
+```
+
+  </div>  
+
+  <!-- Script para funcionalidad de la calculadora -->  
+
+  <script>  
+    const prestamoInput = document.getElementById('prestamo');  
+    const interesInput = document.getElementById('interes');  
+    const periodosInput = document.getElementById('periodos');  
+    const resultado = document.getElementById('resultado');  
+
+    document.getElementById('calcular').addEventListener('click', function(){  
+      const prestamo = parseFloat(prestamoInput.value);  
+      const interes = parseFloat(interesInput.value) / 100;  
+      const periodos = parseInt(periodosInput.value);  
+
+      if(isNaN(prestamo) || isNaN(interes) || isNaN(periodos)){  
+        resultado.textContent = "Por favor ingresa todos los valores.";  
+        return;  
+      }  
+
+      const vf = prestamo * Math.pow(1 + (interes/12), periodos);  
+      resultado.textContent = "Valor Futuro: L " + vf.toFixed(2);  
+    });  
+
+    document.getElementById('limpiar').addEventListener('click', function(){  
+      prestamoInput.value = "";  
+      interesInput.value = "";  
+      periodosInput.value = "";  
+      resultado.textContent = "";  
+    });  
+  </script>  
+
+</section>  
+
+          
+
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- SUCURSALES -->
+    <section id="sucursales" class="section">
+      <div class="container">
+        <h2>Sucursales</h2>
+        <p><strong>Sede central:</strong> Tegucigalpa (capital de Honduras):
+Banco de Desarrollo
+Avenida La Paz, Edificio Desarrollo Empresarial, Piso 5
+Tegucigalpa, Francisco Morazán, Honduras</p>
+        <p><strong>Agencias:</strong> Siguatepeque, Comayagua, San Pedro Sula.</p>
+      </div>
+    </section>
+
+    <!-- ATENCIÓN -->
+    <section id="atencion" class="section alt">
+      <div class="container grid-2">
+        <div>
+          <h2>Atención al cliente</h2>
+          <ul>
+            <li>Tel: 504 22407720</li>
+            <li>WhatsApp</li>
+            <li>Chat en línea</li>
+            <li>Correo electrónico</li>
+            <li>Facebook, Instagram, TikTok, Threads, X</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Soporte y reclamos</h3>
+          <p>Formulario y ayuda en línea.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+ <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container grid-3 footer-grid">
+      <div>
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="#transparencia">Tarifas y comisiones</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#sucursales">Sucursales</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contacto</h4>
+        <p>Tel: 504 22407720</p>
+        <p>Email: contacto@bancodeejemplo.hn</p>
+        <p>Sede central: Tegucigalpa (capital de Honduras):
+<br>Banco de Desarrollo
+Avenida La Paz,
+<br>Edificio Desarrollo 
+Empresarial, Piso 5
+Tegucigalpa, Francisco Morazán, Honduras</p>
+      </div>
+
+      <div>
+        <h4>Redes</h4>
+        <ul>
+          <li>Facebook: Banco de Desarrollo</li>
+          <li>Instagram: Banco_De_Desarrollo25</li>
+          <li>TikTok: Banco De Desarrollo</li>
+          <li>X: BancodeDesarrollo2025</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Banco de Desarrollo — Todos los derechos reservados.</p>
+      <div class="socials" aria-hidden="true">
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="Twitter">TW</a>
+        <a href="#" aria-label="LinkedIn">IN</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Año dinámico en footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Toggle del menú en móvil
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('main-nav');
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true' || false;
+      toggle.setAttribute('aria-expanded', !expanded);
+      nav.classList.toggle('open');
+    });
+
+    // Cerrar menú al seleccionar una opción (mejora UX)
+    nav.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+
+
+</body>
+</html>
